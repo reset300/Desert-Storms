@@ -1,0 +1,15 @@
+{
+  "desertstorms.ui.storm_active": "Sandstorm: Phase %s | %s",
+  "desertstorms.ui.phase": "Phase",
+  "desertstorms.ui.shelter.excellent": "Excellent Shelter",
+  "desertstorms.ui.shelter.good": "Good Shelter",
+  "desertstorms.ui.shelter.moderate": "Moderate Shelter",
+  "desertstorms.ui.shelter.poor": "Poor Shelter",
+  "desertstorms.ui.shelter.minimal": "Minimal Shelter",
+  "desertstorms.ui.shelter.none": "No Shelter",
+  "desertstorms.command.shake.success": "Screen shake triggered! Intensity: %s, Duration: %s",
+  "desertstorms.command.shake.default": "Default screen shake triggered!",
+  "desertstorms.debug.blocked": "Nothing, Fuck off",
+  "block.desertstorms.sand_drift": "Sand Drift",
+  "desertstorms.ui.storm_warning": "Sandstorm approaching..."
+}

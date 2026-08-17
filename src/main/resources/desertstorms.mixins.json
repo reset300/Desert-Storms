@@ -1,0 +1,19 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.BreadRes.DesertStorms.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [],
+  "client": [
+    "client.StormLightTextureMixin",
+    "client.GuiCoordinateScopeMixin",
+    "client.EntityHudCoordinateMixin",
+    "client.DebugScreenCoordinateMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "overwrites": {
+    "requireAnnotations": true
+  }
+}

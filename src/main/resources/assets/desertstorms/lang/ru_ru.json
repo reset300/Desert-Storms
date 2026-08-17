@@ -1,0 +1,15 @@
+{
+  "desertstorms.ui.storm_active": "Буря: Фаза %s | %s",
+  "desertstorms.ui.phase": "Фаза",
+  "desertstorms.ui.shelter.excellent": "Отличное укрытие",
+  "desertstorms.ui.shelter.good": "Хорошее укрытие",
+  "desertstorms.ui.shelter.moderate": "Среднее укрытие",
+  "desertstorms.ui.shelter.poor": "Плохое укрытие",
+  "desertstorms.ui.shelter.minimal": "Минимальное укрытие",
+  "desertstorms.ui.shelter.none": "Нет укрытия",
+  "desertstorms.command.shake.success": "Тряска экрана активирована! Интенсивность: %s, Длительность: %s",
+  "desertstorms.command.shake.default": "Стандартная тряска экрана активирована!",
+  "desertstorms.debug.blocked": "нет иди нахуй",
+  "block.desertstorms.sand_drift": "Песчаный нанос",
+  "desertstorms.ui.storm_warning": "Приближается песчаная буря..."
+}

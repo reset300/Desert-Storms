@@ -1,0 +1,15 @@
+{
+  "desertstorms.ui.storm_active": "Буря: Фаза %s | %s",
+  "desertstorms.ui.phase": "Фаза",
+  "desertstorms.ui.shelter.excellent": "Відмінне укриття",
+  "desertstorms.ui.shelter.good": "Добре укриття",
+  "desertstorms.ui.shelter.moderate": "Помірне укриття",
+  "desertstorms.ui.shelter.poor": "Погане укриття",
+  "desertstorms.ui.shelter.minimal": "Мінімальне укриття",
+  "desertstorms.ui.shelter.none": "Немає укриття",
+  "desertstorms.command.shake.success": "Тремтіння екрана активовано! Інтенсивність: %s, Тривалість: %s",
+  "desertstorms.command.shake.default": "Стандартне тремтіння екрана активовано!",
+  "desertstorms.debug.blocked": "немає, йди нахуй",
+  "block.desertstorms.sand_drift": "Піщаний нанос",
+  "desertstorms.ui.storm_warning": "Наближається піщана буря..."
+}
